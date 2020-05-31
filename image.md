@@ -1,0 +1,1 @@
+![Weather-app](https://github.com/Omoefe-Ugboma/weather-app/blob/master/src/assets/WeatherAppDisplay.png)
